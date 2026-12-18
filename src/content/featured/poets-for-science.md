@@ -1,5 +1,5 @@
 ---
-title: "The Poet\u2019s Laboratory"
+title: "The Poetry Laboratory"
 subtitle: "with Katie Manning & Jane Muschenetz"
 description: "Upcoming panel at the Poets for Science Gathering \u00B7 November 12\u201314, 2026 \u00B7 Kent State University \u00B7 Speakers include current US Poet Laureate Arthur Sze, Maria Popova, Jane Hirshfield, Tracy K. Smith and others."
 image: /images/pfs-banner.jpg
